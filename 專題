@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>問卷分配中...</title>
+  <script>
+    var formA = "https://google.com";
+    var formB = "https://google.com";
+    var target = Math.random() < 0.5 ? formA : formB;
+    window.location.replace(target);
+  </script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding-top:80px;">
+  <p>正在前往問卷，若未自動跳轉請點擊下方按鈕：</p>
+  <a id="btn" href="#" style="display:inline-block;padding:12px 24px;background:#1a73e8;color:#fff;text-decoration:none;border-radius:6px;">進入問卷</a>
+  <script>document.getElementById('btn').href = target;</script>
+</body>
+</html>
