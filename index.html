@@ -3,10 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>問卷分配中...</title>
   <script>
     var formA = "https://docs.google.com/forms/d/e/1FAIpQLSeINoJbemwJNvTITfxkwN2GMvc8hpjN51fS4iwhSzQDTxS-jg/viewform?usp=publish-editor";
     var formB = "https://docs.google.com/forms/d/e/1FAIpQLSfkm2PbQY19M79Ik2qoKQT9s18hue4uh0byk2y2JKwHxQtXBA/viewform?usp=publish-editor";
+    
+    // 每次開啟都獨立 50% 隨機抽籤，不會固定輪流
     var target = Math.random() < 0.5 ? formA : formB;
     window.location.replace(target);
   </script>
